@@ -497,6 +497,55 @@ export const blogPosts: BlogPostContent[] = [
       "Antes de empacar, escríbenos por WhatsApp al (754) 277-8810 con la provincia y el municipio de destino, la lista del paquete y si vas por libra o por caja fija. Te devolvemos tarifa, estimado para ese destino y la vía que más te conviene. Atendemos en 10230 NW 80th Ave, Hialeah Gardens, de lunes a viernes de 9:00 AM a 6:00 PM y sábado y domingo de 10:00 AM a 4:00 PM.",
     ],
   },
+  {
+    slug: "enviar-paquetes-cuba-diciembre-navidad",
+    title:
+      "Enviar paquetes a Cuba en diciembre: qué mandar para Navidad y cuánto cuesta",
+    description:
+      "Diciembre es el mes de enviar a Cuba: desde el Black Friday hasta Año Nuevo, $0.99/lb para alimentos, aseo, medicinas, ropa y calzado y $1.45/lb para artículos duraderos, todos los días, con cajas fijas desde $30.",
+    publishedAt: "2026-12-01",
+    readTime: "5 min",
+    cta: {
+      whatsappText:
+        "Hola, quiero cotizar un envío a Cuba para diciembre. ¿Me confirman tarifa y estimado para mi destino?",
+      label: "Cotizar envío de diciembre",
+      secondaryHref: "/cajas-envios-cuba",
+      secondaryLabel: "Ver cajas fijas",
+    },
+    paragraphs: [
+      "Diciembre es el mes en que más paquetes salen de Miami para Cuba: Navidad y Año Nuevo se celebran en familia, y la caja que llega a tiempo es parte de la fiesta. En CT Envios, en Hialeah Gardens, diciembre tiene sus propios precios: desde el Black Friday hasta Año Nuevo, los precios regulares del período aplican todos los días, sin tener que esperar a un día de la semana.",
+      "La tarifa del período es clara: $0.99/lb para alimentos, aseo, medicina, ropa y calzado, y $1.45/lb para artículos duraderos, todos los días, con mínimo de 15 lb en tarifas por libra. Antes $1.99/lb. Cuando termine el período, vuelve la rotación semanal publicada en ctenvios.com. Los detalles y ejemplos están en [cuánto cuesta enviar a Cuba desde Miami](/blog/cuanto-cuesta-enviar-a-cuba-desde-miami).",
+      "Lo que más se manda para Navidad cabe en esa primera categoría: alimentos no perecederos, productos de aseo, medicinas permitidas, ropa y calzado para la familia. Si tu envío es solo de esa categoría, también puedes usar una [caja fija](/cajas-envios-cuba) y pagar un precio cerrado: 12×12×12 por $30, 15×15×15 por $60 o 16×16×16 por $65, con entrega puerta a puerta y tracking incluido. Las [medicinas](/envio-medicamentos-cuba) van en la misma tarifa de $0.99/lb y también se admiten en caja fija: confirma tu lista por WhatsApp antes de empacar, porque solo se envían medicinas permitidas.",
+      "Para los duraderos — electrodomésticos, piezas y muebles — la tarifa del período es $1.45/lb todos los días. Si el regalo es energía para los apagones, la EcoFlow Delta 3 Classic está en $560 puesta en Cuba, con disponibilidad limitada y reserva por WhatsApp. Antes de comprar cualquier equipo, confirma por WhatsApp la marca, los watts y si el modelo se puede transportar por vía marítima: no todos los equipos ni todas las baterías se aceptan igual.",
+      "No hay un plazo fijo para todos los destinos: el envío va por vía marítima y el estimado depende de la provincia, de aduana y del tipo de carga, así que mientras antes traigas tu paquete, más margen tienes. Al cotizar por WhatsApp te damos el estimado para tu destino, no un promedio genérico. Lo que cambia según la provincia está explicado en [enviar paquetes a Cuba por provincia](/blog/enviar-paquetes-a-cuba-por-provincia).",
+      "Cierra la caja con los datos correctos: provincia, municipio y dirección completa del destinatario, con un teléfono de contacto en Cuba. Declara cada artículo con su nombre concreto, nada de “misceláneas”, y separa en un bulto aparte los alimentos, el aseo y las medicinas. Lo que no se puede enviar está en [artículos prohibidos en envíos a Cuba](/blog/articulos-prohibidos-cuba).",
+      "Cuando el paquete entra en agencia recibes tu número de orden o HBL. Con ese número sigues el envío en ctenvios.com/tracking: recibido, en tránsito, en aduana en Cuba, en reparto y entregado en la puerta del destinatario. Estamos en 10230 NW 80th Ave, Hialeah Gardens, de lunes a viernes de 9:00 AM a 6:00 PM y sábado y domingo de 10:00 AM a 4:00 PM, o escríbenos al (754) 277-8810 con la lista o la foto de tu paquete.",
+    ],
+  },
+  {
+    slug: "como-empacar-caja-enviar-cuba",
+    title:
+      "Cómo empacar una caja para enviar a Cuba desde Miami: guía paso a paso",
+    description:
+      "Empacar bien una caja para Cuba evita roturas, revisiones y demoras: qué caja usar, cómo proteger cada cosa, cómo declarar el contenido y cuándo conviene caja fija o por libra.",
+    publishedAt: "2026-12-01",
+    readTime: "5 min",
+    cta: {
+      whatsappText:
+        "Hola, quiero cotizar un envío a Cuba. Tengo la caja lista, ¿me confirman tarifa y qué necesita el destinatario?",
+      label: "Cotizar mi caja",
+      secondaryHref: "/blog/que-se-puede-enviar-a-cuba-2026",
+      secondaryLabel: "Qué se puede enviar",
+    },
+    paragraphs: [
+      "El empaque decide dos cosas: que todo llegue entero y que la aduana no retenga tu caja para una revisión larga. Una caja bien armada, bien declarada y con los datos correctos se mueve más rápido en cada etapa, del almacén en Hialeah Gardens a la puerta del destinatario en Cuba.",
+      "Primero elige la caja. Si tu envío es solo alimentos, aseo, ropa o medicinas, puedes usar una [caja fija](/cajas-envios-cuba) y pagar un precio cerrado: 12×12×12 por $30, 15×15×15 por $60 o 16×16×16 por $65. Si vas por libra, usa una caja resistente, sin roturas ni humedad, del tamaño justo para el contenido: una caja demasiado grande se aplasta, y una demasiado chica se abre por los lados.",
+      "Empaca de abajo hacia arriba: lo pesado abajo, lo liviano arriba, y rellena cada hueco para que nada se mueva en el viaje por barco. Los frascos y líquidos van en bolsas cerradas, apartados de la ropa; la ropa va doblada y en bolsas, separada por persona si mandas para varias. Las medicinas, en un bulto aparte de los alimentos y el aseo: así se revisan más fácil y no se mezclan olores ni líquidos. Antes de cerrar, toma fotos del contenido y de la caja cerrada.",
+      "Declara cada artículo con su nombre concreto: “arroz”, “jabón de baño”, “camisetas de hombre”, “pastillas para la presión”. Evita la palabra “misceláneas”: una declaración clara reduce revisiones en aduana y hace más fácil cualquier reclamación. Si dudas con un artículo, revisa [qué se puede enviar a Cuba en 2026](/blog/que-se-puede-enviar-a-cuba-2026) y [artículos prohibidos en envíos a Cuba](/blog/articulos-prohibidos-cuba), y manda foto del artículo por WhatsApp antes de empacar.",
+      "El peso también es parte del empaque: en tarifas por libra el mínimo es 15 lb, y se cobra igual aunque la caja pese menos, así que junta todo en un solo envío hasta pasar el mínimo en vez de mandar paquetes chicos por separado. Desde el Black Friday hasta Año Nuevo, $0.99/lb para alimentos, aseo, medicina, ropa y calzado y $1.45/lb para artículos duraderos, todos los días (antes $1.99/lb). Los ejemplos están en [cuánto cuesta enviar a Cuba desde Miami](/blog/cuanto-cuesta-enviar-a-cuba-desde-miami).",
+      "Lleva la caja a 10230 NW 80th Ave, Hialeah Gardens, o ármala con nosotros en la agencia. Al facturar recibes tu número de orden o HBL, y con ese número sigues el envío en ctenvios.com/tracking, como se explica en [cómo rastrear un envío a Cuba](/blog/como-rastrear-un-envio-a-cuba). Atendemos de lunes a viernes de 9:00 AM a 6:00 PM y sábado y domingo de 10:00 AM a 4:00 PM, o escríbenos al (754) 277-8810 con la lista o la foto de tu paquete.",
+    ],
+  },
 ];
 
 export function getServicePage(slug: string): ServicePageContent | undefined {
