@@ -7,9 +7,9 @@ import { site } from "@/content/landing";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: `Enviar a Cuba desde Miami: precios, aduana y tracking | ${site.brand}`,
+  title: `Enviar a Cuba desde Miami: precios de diciembre, aduana y tracking | ${site.brand}`,
   description:
-    "Precios 2026, nuevas reglas de la Aduana de Cuba, qué se puede enviar, cuánto demora el marítimo y cómo rastrear tu paquete. Guías de CT Envios, Hialeah Gardens.",
+    "Precios de diciembre 2026, nuevas reglas de la Aduana de Cuba, qué se puede enviar, cuánto demora el marítimo y cómo rastrear tu paquete. Guías de CT Envios, Hialeah Gardens.",
   alternates: { canonical: "/blog" },
 };
 
