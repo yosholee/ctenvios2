@@ -45,6 +45,13 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        // Detectada en la auditoría del 2026-12-01: era la única de las 6 URLs
+        // que Google listaba como 404 sin redirección viva.
+        source: "/blog/limites-alimentos-aduana-cuba",
+        destination: "/envio-alimentos-cuba",
+        permanent: true,
+      },
+      {
         // URL fantasma que Google mostraba sin existir (404). El dueño decidió
         // no publicar la comparativa con nombres de competidores: 301 a la home.
         source: "/blog/mejores-agencias-envios-cuba-miami",
