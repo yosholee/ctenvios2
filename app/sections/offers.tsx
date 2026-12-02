@@ -59,7 +59,13 @@ export function Offers(): ReactElement {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-5 lg:grid-cols-3">
+        <div
+          className={
+            promoOffers.length === 2
+              ? "mt-14 grid gap-5 sm:grid-cols-2 lg:mx-auto lg:max-w-4xl"
+              : "mt-14 grid gap-5 lg:grid-cols-3"
+          }
+        >
           {promoOffers.map((offer) => {
             const whatsappHref = `${site.whatsappUrl}?text=${encodeURIComponent(
               `Hola, quiero cotizar la oferta: ${offer.dayLabel} a ${formatPrice(offer.price)}${offer.unit}`
