@@ -2,7 +2,13 @@ import type { ReactElement } from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Highlighter } from "@/components/ui/highlighter";
-import { formatPrice, getActiveOffers, offers, site } from "@/content/landing";
+import {
+  ecoflowOffer,
+  formatPrice,
+  getActiveOffers,
+  offers,
+  site,
+} from "@/content/landing";
 
 const CARD_ORDER = ["jueves", "duraderos", "finde"];
 
@@ -12,6 +18,7 @@ export function Offers(): ReactElement {
     .sort(
       (a, b) => CARD_ORDER.indexOf(a.id) - CARD_ORDER.indexOf(b.id)
     );
+  const cards = [...promoOffers, ecoflowOffer];
   const highlightIndex = offers.headline.indexOf(offers.highlight);
   const headlineBefore =
     highlightIndex >= 0
@@ -61,14 +68,15 @@ export function Offers(): ReactElement {
 
         <div
           className={
-            promoOffers.length === 2
+            cards.length === 2
               ? "mt-14 grid gap-5 sm:grid-cols-2 lg:mx-auto lg:max-w-4xl"
               : "mt-14 grid gap-5 lg:grid-cols-3"
           }
         >
-          {promoOffers.map((offer) => {
+          {cards.map((offer) => {
             const whatsappHref = `${site.whatsappUrl}?text=${encodeURIComponent(
-              `Hola, quiero cotizar la oferta: ${offer.dayLabel} a ${formatPrice(offer.price)}${offer.unit}`
+              offer.ctaMessage ??
+                `Hola, quiero cotizar la oferta: ${offer.dayLabel} a ${formatPrice(offer.price)}${offer.unit}`
             )}`;
 
             return (
@@ -82,11 +90,13 @@ export function Offers(): ReactElement {
 
                 <p className="mt-3 flex items-baseline justify-center gap-1">
                   <span className="text-[52px] leading-none font-extrabold tracking-tight text-brand-navy tabular-nums">
-                    {formatPrice(offer.price)}
+                    {offer.priceLabel ?? formatPrice(offer.price)}
                   </span>
-                  <span className="text-xl font-bold text-brand-navy/50">
-                    {offer.unit}
-                  </span>
+                  {offer.unit ? (
+                    <span className="text-xl font-bold text-brand-navy/50">
+                      {offer.unit}
+                    </span>
+                  ) : null}
                 </p>
 
                 <p className="mt-3 min-h-12 text-[17px] leading-snug text-brand-navy/65">
@@ -124,7 +134,8 @@ export function Offers(): ReactElement {
                 ) : null}
 
                 <p className="mt-4 text-sm text-brand-navy/50">
-                  Mínimo {offer.minLbs} lb · Puerta a puerta a toda Cuba
+                  {offer.footerNote ??
+                    `Mínimo ${offer.minLbs} lb · Puerta a puerta a toda Cuba`}
                 </p>
               </article>
             );

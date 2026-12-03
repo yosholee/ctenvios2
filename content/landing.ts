@@ -126,6 +126,9 @@ export interface OfferItem {
     src: string;
     alt: string;
   };
+  priceLabel?: string;
+  footerNote?: string;
+  ctaMessage?: string;
 }
 
 export interface OffersContent {
@@ -587,6 +590,38 @@ export const offers: OffersContent = {
       active: false,
     },
   ],
+};
+
+// Tarjeta de producto del período (diciembre 2026): va SOLO en la sección de
+// ofertas, no entra en items para no aparecer en el carrusel del hero.
+// Retirar cuando termine el período Black Friday–Año Nuevo.
+export const ecoflowOffer: OfferItem = {
+  id: "ecoflow",
+  dayLabel: "Todo diciembre",
+  category: "EcoFlow Delta 3 Classic · Puesta en Cuba",
+  price: 560,
+  priceLabel: "$560",
+  regularPrice: 560,
+  unit: "",
+  minLbs: 0,
+  description:
+    "La planta EcoFlow Delta 3 Classic (1024 Wh, 1800 W) puesta en Cuba, precio final.",
+  features: [
+    "1024 Wh · 1800 W",
+    "Precio final, puesta en Cuba",
+    "Disponibilidad limitada",
+    "Reserva por WhatsApp",
+  ],
+  ctaLabel: "Reservar por WhatsApp",
+  featured: false,
+  active: true,
+  footerNote: "Precio final · Puesta en Cuba",
+  ctaMessage:
+    "Hola, quiero reservar la EcoFlow Delta 3 Classic de $560 puesta en Cuba",
+  image: {
+    src: "/images/offers/ecoflow-delta3.jpg",
+    alt: "Planta eléctrica EcoFlow Delta 3 Classic de la oferta de diciembre de CT Envios",
+  },
 };
 
 export const boxes: BoxesContent = {
